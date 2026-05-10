@@ -1,0 +1,16 @@
+[project]
+name = "fastapp"
+version = "0.1.0"
+description = "The basic app skeleton using FastFramework"
+authors = [
+    { name = "David Arias Vázquez", email = "dav.surf@gmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastframework",
+    "uvicorn>=0.46.0",
+]
+
+[tool.uv.sources]
+fastframework = { path = "C:/Users/david.arias/Projects/FastFramework/FastFramework" }
